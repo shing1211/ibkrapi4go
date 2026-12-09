@@ -3,7 +3,7 @@ module github.com/shing1211/ibkrapi4go
 go 1.26.8
 
 require (
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/oapi-codegen/runtime v1.8.0
 	go.uber.org/goleak v1.3.0
 	golang.org/x/time v0.16.0
